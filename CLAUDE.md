@@ -7,6 +7,7 @@
 | 경로 | 내용 |
 |---|---|
 | [skills/pctf-prompt/SKILL.md](skills/pctf-prompt/SKILL.md) | 스킬 본문. 작업 분류, 질문 기준, 자율 진행, 모델 배정, 응답 형식 |
+| [skills/dashboard-ui/SKILL.md](skills/dashboard-ui/SKILL.md) | 대시보드·웹 화면 요청에 넣을 기능 이름. 목록은 같은 폴더의 `catalog.md` |
 | [skills/pctf-prompt/references/workflow.md](skills/pctf-prompt/references/workflow.md) | 계획 작업 절차. 12개 단계와 단계를 고르는 규칙 |
 | [skills/pctf-prompt/references/stages.md](skills/pctf-prompt/references/stages.md) | 생애주기 단계별 PCTF 기본값 |
 | [skills/pctf-prompt/references/templates/](skills/pctf-prompt/references/templates/) | 계획 파일, 산출물, 태스크 설명, 완료 리포트의 틀 |

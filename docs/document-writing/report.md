@@ -14,7 +14,7 @@
 | 목표 완료일 | 2027-01-01 |
 | 실제 완료일 | 2027-01-01 |
 | 계획 파일 | [pctf-prompt-plan.md](pctf-prompt-plan.md) |
-| 저장소와 PR | PR_LINK |
+| 저장소와 PR | [PR 2](https://github.com/trhezilnuk-git/pctf-prompt/pull/2) |
 
 ## 단계와 산출물
 
@@ -27,7 +27,7 @@
 | 05 테스트 계획 | 제외: 실행되는 코드가 없다 | | | |
 | 06 테스트 코드 | 제외: 실행되는 코드가 없다 | | | |
 | 07 개발 계획 | 제외: 작업이 작다 | | | |
-| 08 개발 | 포함 | [스킬](../../skills/document-writing/SKILL.md), PR_LINK | Opus 5.6 | 완료 |
+| 08 개발 | 포함 | [스킬](../../skills/document-writing/SKILL.md), [PR 2](https://github.com/trhezilnuk-git/pctf-prompt/pull/2) | Opus 5.6 | 완료 |
 | 09 검증 계획 | 제외: 항목을 계획 파일에 적었다 | | | |
 | 10 검증 | 포함 | [검증 결과 리포트](10-verification-report.md) | Sonnet 5.6 | 완료 |
 | 11 배포 계획 | 제외: 배포가 없다 | | | |

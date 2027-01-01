@@ -32,11 +32,13 @@ description: "작업을 요청받으면 가장 먼저 적용한다. 요청을 �
 
 화면, 대시보드, 웹 페이지를 만들거나 고치는 요청이면 [dashboard-ui](../dashboard-ui/SKILL.md)를 읽고, 카탈로그에서 고른 기능 이름을 요청에 넣는다.
 
+보고서, 기획서, 메일, 공지, 회의록, 기술 문서를 쓰거나 구성을 바꾸는 요청이면 [document-writing](../document-writing/SKILL.md)을 읽고, 카탈로그에서 고른 구성 요소 이름을 요청에 넣는다.
+
 ## 3. 계획 작업
 
 [references/workflow.md](references/workflow.md)를 읽고 그 순서대로 한다.
 
-1. **사실 확인.** 아래 "사실 확인" 절대로 근거를 모은다. 화면, 대시보드, 웹 페이지를 만들거나 고치는 요청이면 [dashboard-ui](../dashboard-ui/SKILL.md)를 읽고, 카탈로그에서 고른 기능 이름을 최적화 프롬프트의 Task에 넣는다.
+1. **사실 확인.** 아래 "사실 확인" 절대로 근거를 모은다. 화면, 대시보드, 웹 페이지를 만들거나 고치는 요청이면 [dashboard-ui](../dashboard-ui/SKILL.md)를 읽고, 카탈로그에서 고른 기능 이름을 최적화 프롬프트의 Task에 넣는다. 보고서, 기획서, 메일, 공지, 회의록, 기술 문서를 쓰거나 구성을 바꾸는 요청이면 [document-writing](../document-writing/SKILL.md)을 읽고, 고른 구성 요소 이름을 최적화 프롬프트의 Format에 넣는다.
 2. **PCTF 재구성.** [references/templates/prompt.md](references/templates/prompt.md)의 틀을 채운다. 생애주기 단계별 기본값은 [references/stages.md](references/stages.md)의 해당 카드에 있다.
 3. **단계 선택.** 요청을 보고 12개 단계 중 필요한 단계와 그 아래 서브 태스크를 고른다. 고르지 않은 단계는 산출물을 만들지 않는다.
 4. **계획 파일.** `docs/<작업명>/pctf-prompt-plan.md`를 만든다. Fable 5.2가 세운다.
